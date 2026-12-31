@@ -33,16 +33,16 @@ A **sharehouse** (シェアハウス) is a form of shared housing where multiple
 - **Private bedroom**: Your own lockable room
 - **Shared common areas**: Kitchen, living room, bathroom, sometimes laundry
 - **Flexible contracts**: Often month-to-month or short-term (3-6 months)
-- **All-inclusive rent**: Utilities, internet, and furniture typically included
+- **Bundled costs**: Check which utilities, internet service, and furnishings the monthly price covers
 - **International community**: Many houses have diverse, multicultural residents
-- **Minimal initial costs**: Much lower than traditional apartments (no key money, gift money, etc.)
+- **Move-in costs**: Ask for an itemized quote to compare with a traditional apartment
 
 ## Why Choose a Sharehouse?
 
 ### Financial Benefits
 
-- **Lower upfront costs**: No key money (礼金), gift money (敷金), or realtor fees
-- **All-inclusive rent**: Utilities, internet, and furniture included
+- **Upfront savings**: Some offers waive key money (礼金). Check separately for a [security deposit (敷金)](https://www.mlit.go.jp/common/001317844.pdf#page=16) and agency fees.
+- **Monthly budgeting**: A fixed service fee can make some bills predictable
 - **No furniture needed**: Rooms come furnished, common areas fully equipped
 - **Flexible contracts**: Avoid long-term commitment penalties
 
@@ -322,7 +322,7 @@ A **sharehouse** (シェアハウス) is a form of shared housing where multiple
 ### What's Typically Included in Rent
 
 ✅ **Usually Included:**
-- Utilities (electricity, gas, water)
+- Utilities (electricity, gas, water) may be covered by a separate service fee. Check for usage limits.
 - Internet/WiFi
 - Furniture in private room (bed, desk, chair, storage)
 - Common area furniture and appliances
@@ -349,7 +349,7 @@ A **sharehouse** (シェアハウス) is a form of shared housing where multiple
 | **Deposit (敷金)** | ¥10,000 - ¥30,000 | 1-2 months rent |
 | **Key Money (礼金)** | ¥0 | 1-2 months rent |
 | **Agent Fee** | ¥0 | 1 month rent |
-| **Utilities** | Included | ¥8,000 - ¥15,000/month |
+| **Utilities** | Check the service fee and any usage cap | ¥8,000 - ¥15,000/month |
 | **Internet** | Included | ¥4,000 - ¥6,000/month |
 | **Furniture** | Included | ¥100,000 - ¥300,000 |
 | **Contract Length** | 3-6 months typical | 2 years typical |
@@ -605,7 +605,7 @@ A **sharehouse** (シェアハウス) is a form of shared housing where multiple
 
 **Financial:**
 - Low initial costs (10-20% of traditional apartment)
-- All-inclusive rent (no surprise bills)
+- Some plans bundle several bills into one monthly payment
 - No furniture needed
 - Flexible contracts
 - Can move relatively cheaply
@@ -1073,7 +1073,12 @@ A: Yes, you must register at the ward office. Sharehouses provide necessary docu
 ### Costs & Contracts
 
 **Q: What's included in the rent?**
-A: Almost always: utilities, internet, furniture. Sometimes: bedding, toiletries, cleaning supplies.
+A: Ask for the rent, the common service fee (共益費), and a list of what each covers. Confirm internet, furniture, bedding, and supplies for your room.
+
+**Q: Can I still get a utility bill if utilities are included?**
+A: Check the terms for your building. [XROSS HOUSE](https://x-house.co.jp/en/faq/price/29/) includes water, gas, and electricity in its fixed sharehouse service fee. [Oakhouse](https://www.oakhouse.jp/eng/helpcenter/faq/657) explains how it charges for excess usage and divides costs when individual rooms have no meters. Ask “Is there a limit per room or per resident, and how is any excess split?”
+
+For practice, [CatCasa’s Japanese ad reading exercise](https://jason-shen2.github.io/catcasa-rental-data/read-rent/) compares two fictional offers. Change the utility bill to see how a cap affects the monthly total.
 
 **Q: Are there hidden fees?**
 A: Reputable companies are transparent. Watch for: cleaning fees, maintenance fees, key replacement fees.
